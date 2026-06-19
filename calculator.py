@@ -5,3 +5,4 @@ b = float(input("Enter second number: "))
 
 print("Sum =", a + b)
 print("Difference =", a - b)
+print("Multiplication", a*b)
